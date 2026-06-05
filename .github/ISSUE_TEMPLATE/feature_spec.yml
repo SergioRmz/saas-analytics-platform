@@ -1,0 +1,51 @@
+name: Feature Spec Request
+description: Request a new feature that should start with a Spec Kit specification.
+title: "[Spec]: "
+labels:
+  - spec
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this issue to capture the initial what and why. The implementation details belong in `plan.md` after `/speckit.plan`.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What user problem, workflow, or outcome should this address?
+      placeholder: Describe the user-facing need.
+    validations:
+      required: true
+  - type: textarea
+    id: users
+    attributes:
+      label: Users and scenarios
+      description: Who benefits, and what are the main scenarios?
+      placeholder: List key users and expected journeys.
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: Measurable success
+      description: How will we know this is complete and useful?
+      placeholder: Include measurable outcomes where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: business-grain
+    attributes:
+      label: Business meaning and grain
+      description: For analytics work, define the metric/business meaning and expected grain.
+      placeholder: One row per account per month; churn excludes test accounts; revenue date is paid_at.
+    validations:
+      required: false
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints or assumptions
+      description: Capture known constraints, excluded scope, or assumptions.
+      placeholder: Avoid prescribing implementation unless it is a real constraint.
+    validations:
+      required: false

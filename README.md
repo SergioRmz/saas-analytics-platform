@@ -1,4 +1,12 @@
-# Data Systems Course
+# SaaS Analytics Platform
+
+PostgreSQL-based analytics platform for a SaaS-style business. The project models, stores, queries,
+validates, optimizes, documents, and explains business data with SQL, data engineering practices,
+and responsible AI-assisted development.
+
+The repository is intended to read as a technical portfolio project: business context, data model
+decisions, metric definitions, validation steps, performance evidence, and AI usage must be
+documented as capabilities are added.
 
 ## Base de datos local
 
@@ -39,3 +47,17 @@ docker compose down -v
 ## Credenciales
 
 Las credenciales reales estan en `.env`, que esta ignorado por Git. No subas ese archivo al repositorio.
+
+## Desarrollo guiado por especificaciones
+
+El proyecto usa GitHub Spec Kit con OpenCode para trabajar con especificaciones antes de implementar cambios no triviales.
+
+- Guia del flujo: `docs/spec-driven-development.md`
+- Constitucion del proyecto: `.specify/memory/constitution.md`
+- Decisiones tecnicas: `docs/decisions/`
+- Definiciones de metricas: `docs/metrics/`
+- Registro de trabajo asistido por IA: `docs/ai_logs/`
+- Comandos OpenCode: `/speckit.constitution`, `/speckit.specify`, `/speckit.clarify`, `/speckit.plan`, `/speckit.tasks`, `/speckit.analyze`, `/speckit.implement`
+- Convencion de ramas: `###-nombre-de-feature` usando numeracion secuencial, por ejemplo `001-add-revenue-metrics`
+
+Antes de abrir un PR, referencia el directorio `specs/[###-feature-name]/`, documenta comandos de verificacion y completa la plantilla de pull request en `.github/PULL_REQUEST_TEMPLATE.md`.
